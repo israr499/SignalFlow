@@ -238,7 +238,7 @@ document.addEventListener("click", async (e) => {
       break;
     case "profile":
       popup(
-        "Mir Hamza",
+        "Israr Ayub",
         '<p>Local operator · Local SQLite</p><a href="#settings" data-do="close">Playback settings →</a>',
       );
       break;
