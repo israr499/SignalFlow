@@ -34,9 +34,14 @@ def create_app(database_path=None):
             "127.0.0.1",
             "[::1]",
             "signalflow-opal-sigma.vercel.app",
-            os.getenv("VERCEL_URL", "localhost")
+            "signalflow-git-main-israr-ayubs-projects.vercel.app",
+            os.getenv("VERCEL_URL", "localhost"),
+            os.getenv("VERCEL_BRANCH_URL", "localhost"),
+            os.getenv("VERCEL_PROJECT_PRODUCTION_URL", "localhost")
         ]
     )
+
+    database.init(app)
 
     # Initialize database
     database.init(app)
@@ -155,6 +160,7 @@ def create_app(database_path=None):
 
 # Flask application entry point for Vercel
 app = create_app()
+
 
 
 # Local development server
