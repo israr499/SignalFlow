@@ -33,7 +33,7 @@ def create_app(database_path=None):
             "localhost",
             "127.0.0.1",
             "[::1]",
-            "signalflow-opal-sigma.vercel.app",
+            "signalfloww.vercel.app/",
             "signalflow-git-main-israr-ayubs-projects.vercel.app",
             os.getenv("VERCEL_URL", "localhost"),
             os.getenv("VERCEL_BRANCH_URL", "localhost"),
